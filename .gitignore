@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# editors and temp files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# R
+.Rhistory
+.RData
+.Rproj.user
+
+# pipeline outputs
+gwas*/
+qc/
+gp/
+logs/
+figures/
+*.log
+
+# local settings
+config.sh
+
+# data (never commit genotypes or phenotypes)
+*.bed
+*.bim
+*.fam
+*.vcf
+*.vcf.gz
+*.tbi
+*.txt
+!requirements.txt
+!LICENSE.txt
+*.xlsx
+*.csv
+*.tsv

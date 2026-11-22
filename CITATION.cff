@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the publication below."
+title: "GWAS pipeline for regional backfat thickness in commercial crossbred pigs"
+authors:
+  - family-names: "Su"
+    given-names: "Yang"
+  - family-names: "Wu"
+    given-names: "Siming"
+  - family-names: "Xue"
+    given-names: "Yahui"
+  - family-names: "Zhou"
+    given-names: "Lei"
+  - family-names: "Liu"
+    given-names: "Jianfeng"
+version: "1.0.0"
+date-released: "2026-11-22"
+license: MIT
